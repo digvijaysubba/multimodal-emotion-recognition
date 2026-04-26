@@ -14,7 +14,7 @@ It compares multiple machine learning and deep learning models and provides a \*
 
 
 
-\## 🚀 Features
+\## Features
 
 
 
@@ -42,7 +42,7 @@ It compares multiple machine learning and deep learning models and provides a \*
 
 
 
-\## 📊 Results
+\##  Results
 
 
 
@@ -70,7 +70,7 @@ It compares multiple machine learning and deep learning models and provides a \*
 
 
 
-\### 📈 Model Comparison
+\###  Model Comparison
 
 
 
@@ -110,7 +110,7 @@ It compares multiple machine learning and deep learning models and provides a \*
 
 
 
-\## ▶️ Usage
+\## Usage
 
 
 
@@ -125,7 +125,7 @@ python train\_lstm\_audio.py
 python evaluate.py
 
 
-## 🌐 Dashboard
+##  Dashboard
 
 
 
@@ -152,26 +152,7 @@ npm run dev
 Open: http://localhost:3000
 
 
-
-
-
-👉 This is \*\*important\*\* because:
-
-\- Shows your project is runnable
-
-\- Shows full-stack skills (very valuable)
-
-
-
-\---
-
-
-
-\### ✔ Keep this section
-
-```md
-
-\## 🎯 Key Insights
+\## Key Insights
 
 
 
