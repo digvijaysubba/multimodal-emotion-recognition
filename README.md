@@ -165,7 +165,7 @@ Open: http://localhost:3000
 \- Audio modality performs better than image in this setup  
 
 
-## 📎 Author
+## Author
 
 
 
