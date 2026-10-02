@@ -28,7 +28,7 @@ X_train, X_val, y_train, y_val, y_train_raw, y_val_raw = train_test_split(
 )
 
 # -------------------------
-# ✅ NORMALIZE (ADD THIS)
+# NORMALIZE 
 # -------------------------
 X_mean = X_train.mean(axis=(0, 1), keepdims=True)
 X_std  = X_train.std(axis=(0, 1), keepdims=True) + 1e-6
